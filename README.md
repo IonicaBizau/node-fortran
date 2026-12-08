@@ -33,6 +33,8 @@ sudo apt-get install fort77
 # OS X
 brew install gcc
 ```
+
+On Windows, install `gfortran` (e.g. via [MinGW-w64](https://www.mingw-w64.org/) or [MSYS2](https://www.msys2.org/)) and make sure the directory containing `gfortran.exe` is in your `PATH`. See [GFortranBinariesWindows](https://gcc.gnu.org/wiki/GFortranBinariesWindows) for more options.
 ## :clipboard: Example
 
 ```js
@@ -51,11 +53,15 @@ fotran(`
 
 ## :memo: Documentation
 
-### `fortran(input, callback)`
+### `fortran(input, options, callback)`
 Runs Fortran code from the Node.js side.
 
 #### Params
 - **String|Path** `input`: The Fortran code to execute, or a path to a Fortran file (generally having the `.f` extension).
+- **Object** `options`: An optional object containing the following fields:
+
+ - `output` (String): The path where the compiled executable should be stored. When provided, the executable is kept after running (by default it is deleted).
+
 - **Function** `callback`: The callback function called with `err`, `stdout` and `stderr`.
 
 ## :question: Get Help

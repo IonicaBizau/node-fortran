@@ -44,7 +44,8 @@
             "brew install gcc"
           ]
         }
-      }
+      },
+      "On Windows, install `gfortran` (e.g. via [MinGW-w64](https://www.mingw-w64.org/) or [MSYS2](https://www.msys2.org/)) and make sure the directory containing `gfortran.exe` is in your `PATH`. See [GFortranBinariesWindows](https://gcc.gnu.org/wiki/GFortranBinariesWindows) for more options."
     ]
   },
   "dependencies": {

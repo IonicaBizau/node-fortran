@@ -53,7 +53,8 @@ fotran(`
 
 ## :memo: Documentation
 
-### `fortran(input, options, callback)`
+### `fortran(input, options, callback)` <sup><small><kbd>function</kbd></small></sup>
+
 Runs Fortran code from the Node.js side.
 
 #### Params
@@ -61,7 +62,6 @@ Runs Fortran code from the Node.js side.
 - **Object** `options`: An optional object containing the following fields:
 
  - `output` (String): The path where the compiled executable should be stored. When provided, the executable is kept after running (by default it is deleted).
-
 - **Function** `callback`: The callback function called with `err`, `stdout` and `stderr`.
 
 ## :question: Get Help
